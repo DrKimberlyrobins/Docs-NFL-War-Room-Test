@@ -1,9 +1,9 @@
 {
   "model": "pregame_logistic_v2",
   "season": 2026,
-  "generated_utc": "2026-12-19T17:09:38.583065+00:00",
-  "feature_cutoff_date": "2026-12-19",
-  "games_count": 80,
+  "generated_utc": "2026-12-20T17:22:45.844660+00:00",
+  "feature_cutoff_date": "2026-12-20",
+  "games_count": 89,
   "probability_definition": "Binary win probability conditional on no tie",
   "source": "nflreadpy 2026 schedules and play-by-play",
   "notes": [
@@ -1562,8 +1562,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1587,8 +1587,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1612,8 +1612,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1637,8 +1637,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1662,8 +1662,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1687,8 +1687,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1712,8 +1712,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1737,8 +1737,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1762,8 +1762,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1787,8 +1787,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1812,8 +1812,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1837,8 +1837,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1862,8 +1862,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1874,21 +1874,21 @@
       "away": "HOU",
       "home": "PHI",
       "model": "pregame_logistic_v2",
-      "home_win_probability": 39.49,
-      "away_win_probability": 60.51,
+      "home_win_probability": 40.75,
+      "away_win_probability": 59.25,
       "model_favorite": "HOU",
       "home_games_in_features": 8,
       "away_games_in_features": 8,
       "features": {
-        "off_epa_diff": -0.14458859928074524,
-        "def_epa_allowed_diff": 0.05155665020941084,
-        "points_for_diff": -6.5,
+        "off_epa_diff": -0.12722029430665346,
+        "def_epa_allowed_diff": 0.06893514327308922,
+        "points_for_diff": -6.125,
         "points_allowed_diff": 7.625,
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1899,21 +1899,21 @@
       "away": "BUF",
       "home": "DEN",
       "model": "pregame_logistic_v2",
-      "home_win_probability": 50.55,
-      "away_win_probability": 49.45,
-      "model_favorite": "DEN",
+      "home_win_probability": 49.88,
+      "away_win_probability": 50.12,
+      "model_favorite": "BUF",
       "home_games_in_features": 8,
       "away_games_in_features": 8,
       "features": {
-        "off_epa_diff": -0.040651999044368586,
-        "def_epa_allowed_diff": 0.040090957362240075,
-        "points_for_diff": -2.125,
-        "points_allowed_diff": 2.25,
+        "off_epa_diff": -0.050880492177760875,
+        "def_epa_allowed_diff": 0.030142954131923798,
+        "points_for_diff": -2.25,
+        "points_allowed_diff": 2.5,
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1924,21 +1924,21 @@
       "away": "GB",
       "home": "CHI",
       "model": "pregame_logistic_v2",
-      "home_win_probability": 61.6,
-      "away_win_probability": 38.4,
+      "home_win_probability": 62.09,
+      "away_win_probability": 37.91,
       "model_favorite": "CHI",
       "home_games_in_features": 8,
       "away_games_in_features": 8,
       "features": {
-        "off_epa_diff": 0.01859971785103549,
-        "def_epa_allowed_diff": -0.08161795142916883,
-        "points_for_diff": 4.125,
-        "points_allowed_diff": -3.375,
+        "off_epa_diff": 0.038073270893849626,
+        "def_epa_allowed_diff": -0.03387934139102801,
+        "points_for_diff": 3.75,
+        "points_allowed_diff": -2.0,
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1949,21 +1949,21 @@
       "away": "LA",
       "home": "SEA",
       "model": "pregame_logistic_v2",
-      "home_win_probability": 59.42,
-      "away_win_probability": 40.58,
+      "home_win_probability": 62.44,
+      "away_win_probability": 37.56,
       "model_favorite": "SEA",
       "home_games_in_features": 8,
       "away_games_in_features": 8,
       "features": {
-        "off_epa_diff": 0.0413447007507066,
-        "def_epa_allowed_diff": 0.014320824492212308,
-        "points_for_diff": 0.375,
+        "off_epa_diff": 0.07030061017265077,
+        "def_epa_allowed_diff": 0.023681190659339185,
+        "points_for_diff": 1.75,
         "points_allowed_diff": -1.75,
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -1987,8 +1987,8 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     },
     {
@@ -2012,8 +2012,233 @@
         "home_games": 8.0,
         "away_games": 8.0
       },
-      "feature_cutoff_date": "2026-12-19",
-      "snapshot_generated_utc": "2026-12-19T17:09:38.583065+00:00",
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
+      "status": "pregame"
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "date": "2026-12-27",
+      "week": 16,
+      "away": "ARI",
+      "home": "NO",
+      "model": "pregame_logistic_v2",
+      "home_win_probability": 63.03,
+      "away_win_probability": 36.97,
+      "model_favorite": "NO",
+      "home_games_in_features": 8,
+      "away_games_in_features": 8,
+      "features": {
+        "off_epa_diff": 0.05358416824988152,
+        "def_epa_allowed_diff": -0.0333050945840682,
+        "points_for_diff": 2.75,
+        "points_allowed_diff": -2.0,
+        "home_games": 8.0,
+        "away_games": 8.0
+      },
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
+      "status": "pregame"
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "date": "2026-12-27",
+      "week": 16,
+      "away": "CAR",
+      "home": "PIT",
+      "model": "pregame_logistic_v2",
+      "home_win_probability": 46.21,
+      "away_win_probability": 53.79,
+      "model_favorite": "CAR",
+      "home_games_in_features": 8,
+      "away_games_in_features": 8,
+      "features": {
+        "off_epa_diff": -0.07462297014209282,
+        "def_epa_allowed_diff": -0.12896409387041496,
+        "points_for_diff": -7.875,
+        "points_allowed_diff": -12.125,
+        "home_games": 8.0,
+        "away_games": 8.0
+      },
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
+      "status": "pregame"
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "date": "2026-12-27",
+      "week": 16,
+      "away": "CLE",
+      "home": "BAL",
+      "model": "pregame_logistic_v2",
+      "home_win_probability": 48.59,
+      "away_win_probability": 51.41,
+      "model_favorite": "CLE",
+      "home_games_in_features": 8,
+      "away_games_in_features": 8,
+      "features": {
+        "off_epa_diff": -0.07390215445356654,
+        "def_epa_allowed_diff": 0.08078663668402582,
+        "points_for_diff": -1.375,
+        "points_allowed_diff": 10.875,
+        "home_games": 8.0,
+        "away_games": 8.0
+      },
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
+      "status": "pregame"
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "date": "2026-12-27",
+      "week": 16,
+      "away": "JAX",
+      "home": "DAL",
+      "model": "pregame_logistic_v2",
+      "home_win_probability": 57.27,
+      "away_win_probability": 42.73,
+      "model_favorite": "DAL",
+      "home_games_in_features": 8,
+      "away_games_in_features": 8,
+      "features": {
+        "off_epa_diff": 0.0320927117580595,
+        "def_epa_allowed_diff": 0.18003520265789025,
+        "points_for_diff": 1.25,
+        "points_allowed_diff": 12.25,
+        "home_games": 8.0,
+        "away_games": 8.0
+      },
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
+      "status": "pregame"
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "date": "2026-12-27",
+      "week": 16,
+      "away": "LAC",
+      "home": "MIA",
+      "model": "pregame_logistic_v2",
+      "home_win_probability": 49.81,
+      "away_win_probability": 50.19,
+      "model_favorite": "LAC",
+      "home_games_in_features": 8,
+      "away_games_in_features": 8,
+      "features": {
+        "off_epa_diff": -0.05138582102390424,
+        "def_epa_allowed_diff": -0.019861947456746055,
+        "points_for_diff": -3.75,
+        "points_allowed_diff": -1.0,
+        "home_games": 8.0,
+        "away_games": 8.0
+      },
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
+      "status": "pregame"
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "date": "2026-12-27",
+      "week": 16,
+      "away": "NE",
+      "home": "NYJ",
+      "model": "pregame_logistic_v2",
+      "home_win_probability": 55.73,
+      "away_win_probability": 44.27,
+      "model_favorite": "NYJ",
+      "home_games_in_features": 8,
+      "away_games_in_features": 8,
+      "features": {
+        "off_epa_diff": 0.012495359596513054,
+        "def_epa_allowed_diff": 0.06353473541083206,
+        "points_for_diff": -1.0,
+        "points_allowed_diff": 3.25,
+        "home_games": 8.0,
+        "away_games": 8.0
+      },
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
+      "status": "pregame"
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "date": "2026-12-27",
+      "week": 16,
+      "away": "SF",
+      "home": "KC",
+      "model": "pregame_logistic_v2",
+      "home_win_probability": 41.85,
+      "away_win_probability": 58.15,
+      "model_favorite": "SF",
+      "home_games_in_features": 8,
+      "away_games_in_features": 8,
+      "features": {
+        "off_epa_diff": -0.10382533134265212,
+        "def_epa_allowed_diff": -0.03590374133513594,
+        "points_for_diff": -9.0,
+        "points_allowed_diff": -4.5,
+        "home_games": 8.0,
+        "away_games": 8.0
+      },
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
+      "status": "pregame"
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "date": "2026-12-27",
+      "week": 16,
+      "away": "TB",
+      "home": "ATL",
+      "model": "pregame_logistic_v2",
+      "home_win_probability": 39.31,
+      "away_win_probability": 60.69,
+      "model_favorite": "TB",
+      "home_games_in_features": 8,
+      "away_games_in_features": 8,
+      "features": {
+        "off_epa_diff": -0.11198408625516049,
+        "def_epa_allowed_diff": 0.08350833165263125,
+        "points_for_diff": -9.375,
+        "points_allowed_diff": 4.0,
+        "home_games": 8.0,
+        "away_games": 8.0
+      },
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
+      "status": "pregame"
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "date": "2026-12-27",
+      "week": 16,
+      "away": "TEN",
+      "home": "LV",
+      "model": "pregame_logistic_v2",
+      "home_win_probability": 49.6,
+      "away_win_probability": 50.4,
+      "model_favorite": "TEN",
+      "home_games_in_features": 8,
+      "away_games_in_features": 8,
+      "features": {
+        "off_epa_diff": -0.04675714839746211,
+        "def_epa_allowed_diff": -0.013968761642843469,
+        "points_for_diff": -4.125,
+        "points_allowed_diff": -2.125,
+        "home_games": 8.0,
+        "away_games": 8.0
+      },
+      "feature_cutoff_date": "2026-12-20",
+      "snapshot_generated_utc": "2026-12-20T17:22:45.844660+00:00",
       "status": "pregame"
     }
   ]
